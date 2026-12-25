@@ -1,5 +1,7 @@
 # Rabat–Salé 3D
 
+**Live demo:** [https://mirikani0.github.io/rabat-sale-3d/](https://mirikani0.github.io/rabat-sale-3d/)
+
 An interactive, stylized 3D diorama of **Rabat** and **Salé** across the Bouregreg river mouth, built with **Three.js r188** and **Vite**. All textures are generated procedurally via `CanvasTexture` with zero external asset downloads.
 
 ## Highlights
