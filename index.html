@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rabat–Salé 3D</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <canvas id="scene"></canvas>
+
+  <div class="hud">
+    <div class="title">Rabat–Salé 3D</div>
+    <div class="pills">
+      <button class="pill" data-view="hero">Hero</button>
+      <button class="pill" data-view="kasbah">Kasbah</button>
+      <button class="pill" data-view="hassan">Hassan Tower</button>
+      <button class="pill" data-view="marina">Salé Marina</button>
+      <button class="pill" data-view="top">Top Down</button>
+    </div>
+    <div class="pills">
+      <button class="pill light" data-light="morning">Morning</button>
+      <button class="pill light" data-light="golden">Golden</button>
+      <button class="pill light" data-light="twilight">Twilight</button>
+      <button class="pill icon" id="pauseBtn" title="Pause motion">⏸</button>
+    </div>
+  </div>
+
+  <div class="card hidden" id="card">
+    <button class="card-close" id="cardClose" title="Close">×</button>
+    <h2 id="cardTitle"></h2>
+    <p id="cardText"></p>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
